@@ -1,0 +1,86 @@
+{
+  "protocol": "Table I stable phases",
+  "trials_per_condition": 64,
+  "seed": 9331543,
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "thread_settings": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "cases": {
+    "distinct_third": {
+      "wall_time_ms_p50_p90": [
+        61.60097953397781,
+        93.55066244024785
+      ],
+      "starts_p50_max": [
+        18.0,
+        27
+      ],
+      "total_nfev_p50_max": [
+        408.5,
+        906
+      ]
+    },
+    "repeat_1": {
+      "wall_time_ms_p50_p90": [
+        74.43929207511246,
+        92.69985808059573
+      ],
+      "starts_p50_max": [
+        13.5,
+        18
+      ],
+      "total_nfev_p50_max": [
+        630.0,
+        790
+      ]
+    },
+    "repeat_spreading_1": {
+      "wall_time_ms_p50_p90": [
+        87.26922946516424,
+        112.12165877223015
+      ],
+      "starts_p50_max": [
+        13.5,
+        18
+      ],
+      "total_nfev_p50_max": [
+        421.0,
+        604
+      ]
+    },
+    "repeat_2": {
+      "wall_time_ms_p50_p90": [
+        75.26812446303666,
+        92.88542515132576
+      ],
+      "starts_p50_max": [
+        13.5,
+        18
+      ],
+      "total_nfev_p50_max": [
+        630.0,
+        794
+      ]
+    },
+    "repeat_spreading_2": {
+      "wall_time_ms_p50_p90": [
+        89.38610402401537,
+        111.13353737164289
+      ],
+      "starts_p50_max": [
+        13.5,
+        18
+      ],
+      "total_nfev_p50_max": [
+        421.5,
+        645
+      ]
+    }
+  }
+}

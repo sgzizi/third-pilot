@@ -1,0 +1,561 @@
+{
+  "seed": 9331543,
+  "scenes": 384,
+  "shares": [
+    0.001,
+    0.01,
+    0.04,
+    0.12,
+    0.3333333333333333
+  ],
+  "total_calibration_snr_db": 35,
+  "target_snr_db": 25,
+  "phase_condition": "stable across calibration and target slots",
+  "bootstrap_replicates": 3000,
+  "allocation": "Third slot gets its listed share of the calibration energy. Slots 1 and 2 split the remainder equally.",
+  "pairing": "The original target-transfer scene draws are shared across methods and power fractions. The exact same target pilot is localized after freezing calibration.",
+  "comparison": "Best repeat is the lower of the two method-level P90s. The minimum is recomputed within each paired scene-bootstrap replicate before subtracting distinct-third P90. Intervals are pointwise.",
+  "conditions": {
+    "0.001": {
+      "methods": {
+        "distinct_third": {
+          "p50_m": 0.5292987490144342,
+          "p90_m": 1.5508656174594326,
+          "p50_bootstrap_95_m": [
+            0.46021561100086744,
+            0.5809929452910797
+          ],
+          "p90_bootstrap_95_m": [
+            1.3712369187422162,
+            1.8322837383555766
+          ],
+          "within_10cm": 26,
+          "invalid": 0
+        },
+        "repeat_1": {
+          "p50_m": 1.0366293639972444,
+          "p90_m": 2.184829006995426,
+          "p50_bootstrap_95_m": [
+            0.9300402565266312,
+            1.1352685797168844
+          ],
+          "p90_bootstrap_95_m": [
+            2.013739974893075,
+            2.2951281904240974
+          ],
+          "within_10cm": 18,
+          "invalid": 0
+        },
+        "repeat_2": {
+          "p50_m": 1.023496067430957,
+          "p90_m": 2.1907946656299147,
+          "p50_bootstrap_95_m": [
+            0.932348679458613,
+            1.1371684491258915
+          ],
+          "p90_bootstrap_95_m": [
+            2.0222607632896894,
+            2.455335532679547
+          ],
+          "within_10cm": 15,
+          "invalid": 0
+        },
+        "repeat_spreading_1": {
+          "p50_m": 0.47194997415954115,
+          "p90_m": 1.3277779509846601,
+          "p50_bootstrap_95_m": [
+            0.4214886256143836,
+            0.531481982431005
+          ],
+          "p90_bootstrap_95_m": [
+            1.1974350493650294,
+            1.5317226753253965
+          ],
+          "within_10cm": 32,
+          "invalid": 0
+        },
+        "repeat_spreading_2": {
+          "p50_m": 0.4785468730810867,
+          "p90_m": 1.3513888023533567,
+          "p50_bootstrap_95_m": [
+            0.41759900335882816,
+            0.5531646636999392
+          ],
+          "p90_bootstrap_95_m": [
+            1.185093013004623,
+            1.4887709132789317
+          ],
+          "within_10cm": 33,
+          "invalid": 0
+        }
+      },
+      "best_amplitude_repeat": {
+        "methods": [
+          "repeat_spreading_1",
+          "repeat_spreading_2"
+        ],
+        "observed_method": "repeat_spreading_1",
+        "p90_m": 1.3277779509846601,
+        "p90_bootstrap_95_m": [
+          1.185093013004623,
+          1.4887709132789317
+        ],
+        "p90_reduction_m": -0.22308766647477252,
+        "p90_reduction_bootstrap_95_m": [
+          -0.503242080498729,
+          0.006919030685829997
+        ]
+      },
+      "best_phase_repeat": {
+        "methods": [
+          "repeat_1",
+          "repeat_2"
+        ],
+        "observed_method": "repeat_1",
+        "p90_m": 2.184829006995426,
+        "p90_bootstrap_95_m": [
+          2.0129317295763673,
+          2.2951281904240974
+        ],
+        "p90_reduction_m": 0.6339633895359935,
+        "p90_reduction_bootstrap_95_m": [
+          0.37575549850772383,
+          0.8233979905699522
+        ]
+      }
+    },
+    "0.01": {
+      "methods": {
+        "distinct_third": {
+          "p50_m": 0.31232855217264077,
+          "p90_m": 1.0008029797823192,
+          "p50_bootstrap_95_m": [
+            0.267621049851053,
+            0.3547763786314522
+          ],
+          "p90_bootstrap_95_m": [
+            0.8955995595883426,
+            1.1053832827046692
+          ],
+          "within_10cm": 58,
+          "invalid": 0
+        },
+        "repeat_1": {
+          "p50_m": 1.0334610562085351,
+          "p90_m": 2.154473215597167,
+          "p50_bootstrap_95_m": [
+            0.9415102657545491,
+            1.1669550578244408
+          ],
+          "p90_bootstrap_95_m": [
+            2.014251921097443,
+            2.293900329476396
+          ],
+          "within_10cm": 13,
+          "invalid": 0
+        },
+        "repeat_2": {
+          "p50_m": 1.0191872354930125,
+          "p90_m": 2.1767216216207896,
+          "p50_bootstrap_95_m": [
+            0.9213707462593113,
+            1.140245992310815
+          ],
+          "p90_bootstrap_95_m": [
+            2.0327440958700334,
+            2.3644388780885732
+          ],
+          "within_10cm": 15,
+          "invalid": 0
+        },
+        "repeat_spreading_1": {
+          "p50_m": 0.45877585077169253,
+          "p90_m": 1.340556356042982,
+          "p50_bootstrap_95_m": [
+            0.3982598801691371,
+            0.518636918094786
+          ],
+          "p90_bootstrap_95_m": [
+            1.1959209731747498,
+            1.4765994138290295
+          ],
+          "within_10cm": 31,
+          "invalid": 0
+        },
+        "repeat_spreading_2": {
+          "p50_m": 0.4930642693592245,
+          "p90_m": 1.354269456107824,
+          "p50_bootstrap_95_m": [
+            0.41733568628123263,
+            0.5575567880164503
+          ],
+          "p90_bootstrap_95_m": [
+            1.2202579657636479,
+            1.5194266022491165
+          ],
+          "within_10cm": 29,
+          "invalid": 0
+        }
+      },
+      "best_amplitude_repeat": {
+        "methods": [
+          "repeat_spreading_1",
+          "repeat_spreading_2"
+        ],
+        "observed_method": "repeat_spreading_1",
+        "p90_m": 1.340556356042982,
+        "p90_bootstrap_95_m": [
+          1.1959209731747498,
+          1.4765994138290295
+        ],
+        "p90_reduction_m": 0.3397533762606628,
+        "p90_reduction_bootstrap_95_m": [
+          0.13336483857620607,
+          0.5099733155046393
+        ]
+      },
+      "best_phase_repeat": {
+        "methods": [
+          "repeat_1",
+          "repeat_2"
+        ],
+        "observed_method": "repeat_1",
+        "p90_m": 2.154473215597167,
+        "p90_bootstrap_95_m": [
+          2.014251921097443,
+          2.293900329476396
+        ],
+        "p90_reduction_m": 1.1536702358148478,
+        "p90_reduction_bootstrap_95_m": [
+          0.971125925485012,
+          1.317246372353565
+        ]
+      }
+    },
+    "0.04": {
+      "methods": {
+        "distinct_third": {
+          "p50_m": 0.2101491887229315,
+          "p90_m": 0.7476983223380932,
+          "p50_bootstrap_95_m": [
+            0.17115914158577505,
+            0.24846047408250913
+          ],
+          "p90_bootstrap_95_m": [
+            0.5982626256439529,
+            0.8576049373571789
+          ],
+          "within_10cm": 94,
+          "invalid": 0
+        },
+        "repeat_1": {
+          "p50_m": 1.0501503555904956,
+          "p90_m": 2.149416278145184,
+          "p50_bootstrap_95_m": [
+            0.9198266557447855,
+            1.1438249678168282
+          ],
+          "p90_bootstrap_95_m": [
+            2.0014976856286673,
+            2.31797727950984
+          ],
+          "within_10cm": 14,
+          "invalid": 0
+        },
+        "repeat_2": {
+          "p50_m": 1.0105706236113525,
+          "p90_m": 2.1326080283423767,
+          "p50_bootstrap_95_m": [
+            0.9153440018290384,
+            1.1230432021658552
+          ],
+          "p90_bootstrap_95_m": [
+            2.003781032698691,
+            2.318626587660219
+          ],
+          "within_10cm": 17,
+          "invalid": 0
+        },
+        "repeat_spreading_1": {
+          "p50_m": 0.47970123853488333,
+          "p90_m": 1.3142433156218647,
+          "p50_bootstrap_95_m": [
+            0.4162204723413473,
+            0.5199072305843657
+          ],
+          "p90_bootstrap_95_m": [
+            1.150530726839214,
+            1.4662407355855605
+          ],
+          "within_10cm": 31,
+          "invalid": 0
+        },
+        "repeat_spreading_2": {
+          "p50_m": 0.4657458539007073,
+          "p90_m": 1.3885171710705024,
+          "p50_bootstrap_95_m": [
+            0.4263066980471164,
+            0.5519526196065098
+          ],
+          "p90_bootstrap_95_m": [
+            1.2323440719022116,
+            1.5309734361076015
+          ],
+          "within_10cm": 35,
+          "invalid": 0
+        }
+      },
+      "best_amplitude_repeat": {
+        "methods": [
+          "repeat_spreading_1",
+          "repeat_spreading_2"
+        ],
+        "observed_method": "repeat_spreading_1",
+        "p90_m": 1.3142433156218647,
+        "p90_bootstrap_95_m": [
+          1.150530726839214,
+          1.4662407355855605
+        ],
+        "p90_reduction_m": 0.5665449932837715,
+        "p90_reduction_bootstrap_95_m": [
+          0.3835523336907587,
+          0.813597542167011
+        ]
+      },
+      "best_phase_repeat": {
+        "methods": [
+          "repeat_1",
+          "repeat_2"
+        ],
+        "observed_method": "repeat_2",
+        "p90_m": 2.1326080283423767,
+        "p90_bootstrap_95_m": [
+          1.9939645007734592,
+          2.2723988080179405
+        ],
+        "p90_reduction_m": 1.3849097060042834,
+        "p90_reduction_bootstrap_95_m": [
+          1.1922134595668048,
+          1.6003239608969078
+        ]
+      }
+    },
+    "0.12": {
+      "methods": {
+        "distinct_third": {
+          "p50_m": 0.15519208521357428,
+          "p90_m": 0.5546583228139164,
+          "p50_bootstrap_95_m": [
+            0.13165534828631628,
+            0.17735513483164633
+          ],
+          "p90_bootstrap_95_m": [
+            0.4540507587876662,
+            0.6648968269933632
+          ],
+          "within_10cm": 124,
+          "invalid": 0
+        },
+        "repeat_1": {
+          "p50_m": 1.0241216700089006,
+          "p90_m": 2.174885580135146,
+          "p50_bootstrap_95_m": [
+            0.9309523328726658,
+            1.1323850936108557
+          ],
+          "p90_bootstrap_95_m": [
+            2.007978292711615,
+            2.327192424036937
+          ],
+          "within_10cm": 15,
+          "invalid": 0
+        },
+        "repeat_2": {
+          "p50_m": 1.0002601966130718,
+          "p90_m": 2.1232610365452307,
+          "p50_bootstrap_95_m": [
+            0.9104920824330677,
+            1.1055966972557236
+          ],
+          "p90_bootstrap_95_m": [
+            1.9690049190569758,
+            2.278657667931876
+          ],
+          "within_10cm": 8,
+          "invalid": 0
+        },
+        "repeat_spreading_1": {
+          "p50_m": 0.49039561927974973,
+          "p90_m": 1.4072739007299817,
+          "p50_bootstrap_95_m": [
+            0.4283042470053479,
+            0.5512011009728156
+          ],
+          "p90_bootstrap_95_m": [
+            1.2307398525117441,
+            1.512655488653371
+          ],
+          "within_10cm": 34,
+          "invalid": 0
+        },
+        "repeat_spreading_2": {
+          "p50_m": 0.4818503406865027,
+          "p90_m": 1.4204813443137139,
+          "p50_bootstrap_95_m": [
+            0.4109615402912024,
+            0.5390998910660565
+          ],
+          "p90_bootstrap_95_m": [
+            1.252661415630402,
+            1.5488362628967853
+          ],
+          "within_10cm": 34,
+          "invalid": 0
+        }
+      },
+      "best_amplitude_repeat": {
+        "methods": [
+          "repeat_spreading_1",
+          "repeat_spreading_2"
+        ],
+        "observed_method": "repeat_spreading_1",
+        "p90_m": 1.4072739007299817,
+        "p90_bootstrap_95_m": [
+          1.223769019407261,
+          1.5091426375324095
+        ],
+        "p90_reduction_m": 0.8526155779160653,
+        "p90_reduction_bootstrap_95_m": [
+          0.6381206582016999,
+          0.9799428819278478
+        ]
+      },
+      "best_phase_repeat": {
+        "methods": [
+          "repeat_1",
+          "repeat_2"
+        ],
+        "observed_method": "repeat_2",
+        "p90_m": 2.1232610365452307,
+        "p90_bootstrap_95_m": [
+          1.9690049190569758,
+          2.259851815516045
+        ],
+        "p90_reduction_m": 1.5686027137313143,
+        "p90_reduction_bootstrap_95_m": [
+          1.3759961190025494,
+          1.7446763285526137
+        ]
+      }
+    },
+    "0.33333333": {
+      "methods": {
+        "distinct_third": {
+          "p50_m": 0.13616306674241338,
+          "p90_m": 0.5151312408388102,
+          "p50_bootstrap_95_m": [
+            0.1231270028307623,
+            0.15427364176956831
+          ],
+          "p90_bootstrap_95_m": [
+            0.43950725956309267,
+            0.5855217916098829
+          ],
+          "within_10cm": 141,
+          "invalid": 0
+        },
+        "repeat_1": {
+          "p50_m": 1.0518763484008777,
+          "p90_m": 2.2024756566915755,
+          "p50_bootstrap_95_m": [
+            0.9472081989135334,
+            1.172775172326413
+          ],
+          "p90_bootstrap_95_m": [
+            2.05599437566017,
+            2.403188294091782
+          ],
+          "within_10cm": 14,
+          "invalid": 0
+        },
+        "repeat_2": {
+          "p50_m": 1.0803210719184109,
+          "p90_m": 2.040386983012567,
+          "p50_bootstrap_95_m": [
+            0.964923787964532,
+            1.158809105681795
+          ],
+          "p90_bootstrap_95_m": [
+            1.9105364511731486,
+            2.2380485167724116
+          ],
+          "within_10cm": 13,
+          "invalid": 0
+        },
+        "repeat_spreading_1": {
+          "p50_m": 0.5240733150512401,
+          "p90_m": 1.4117376358581966,
+          "p50_bootstrap_95_m": [
+            0.43687426638258364,
+            0.5919184670502253
+          ],
+          "p90_bootstrap_95_m": [
+            1.1818221050099658,
+            1.559272247165099
+          ],
+          "within_10cm": 34,
+          "invalid": 0
+        },
+        "repeat_spreading_2": {
+          "p50_m": 0.49307516120957445,
+          "p90_m": 1.413271172547718,
+          "p50_bootstrap_95_m": [
+            0.41892177385325335,
+            0.5474094588527817
+          ],
+          "p90_bootstrap_95_m": [
+            1.2511065481033865,
+            1.5781903315238084
+          ],
+          "within_10cm": 31,
+          "invalid": 0
+        }
+      },
+      "best_amplitude_repeat": {
+        "methods": [
+          "repeat_spreading_1",
+          "repeat_spreading_2"
+        ],
+        "observed_method": "repeat_spreading_1",
+        "p90_m": 1.4117376358581966,
+        "p90_bootstrap_95_m": [
+          1.1818221050099658,
+          1.5485598614143679
+        ],
+        "p90_reduction_m": 0.8966063950193863,
+        "p90_reduction_bootstrap_95_m": [
+          0.6707424976575036,
+          1.0479492793595435
+        ]
+      },
+      "best_phase_repeat": {
+        "methods": [
+          "repeat_1",
+          "repeat_2"
+        ],
+        "observed_method": "repeat_2",
+        "p90_m": 2.040386983012567,
+        "p90_bootstrap_95_m": [
+          1.9105364511731486,
+          2.2380485167724116
+        ],
+        "p90_reduction_m": 1.525255742173757,
+        "p90_reduction_bootstrap_95_m": [
+          1.3799592824119955,
+          1.739156302680883
+        ]
+      }
+    }
+  },
+  "runtime_s": 187.48990774992853
+}

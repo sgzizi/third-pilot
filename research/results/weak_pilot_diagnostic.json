@@ -1,0 +1,370 @@
+{
+  "trials": 480,
+  "summed_snr_db": 35,
+  "seed": 2057723,
+  "epsilon_normalization": 0.16,
+  "relative_pass_threshold": {
+    "u3_minus_u1_abs_error": 0.02,
+    "w3_minus_w1_abs_error": 0.05
+  },
+  "dataset": "Identical clean cubic selections, complex observations and bounds as localization_budget.py.",
+  "winding_scope": "Compares geometry-implied winding of the observed contrast to the integer nearest the clean prediction, modulo a per-contrast constant.",
+  "intervention": "Supplies both contrast windings but no initial positions. All other solver choices and noisy phase samples are shared.",
+  "conditions": {
+    "0.001": {
+      "methods": {
+        "blind": {
+          "first_pair_position_p50_p90": [
+            0.6008208694265719,
+            1.5696345297475272
+          ],
+          "relative_u3_abs_p50_p90": [
+            0.00038624557131239357,
+            0.0012724868866874413
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.005621602797497801,
+            0.017367819972875512
+          ],
+          "third_relative_passes": 444,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 446,
+          "exact_third_winding_wilson_95": [
+            0.9026474829206638,
+            0.9488711136960893
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_winding": {
+          "first_pair_position_p50_p90": [
+            0.5429492552158599,
+            1.4594172285899205
+          ],
+          "relative_u3_abs_p50_p90": [
+            0.0003389012567231453,
+            0.0009114165157764366
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.005323540934512052,
+            0.01410957721147197
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 479,
+          "exact_third_winding_wilson_95": [
+            0.988294769693633,
+            0.9996321457986198
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "third_received_snr_db": 5.0,
+      "oracle_p90_reduction_m": {
+        "difference_m": 0.11021730115760664,
+        "paired_bootstrap_95": [
+          0.022398900131758787,
+          0.23496904360466556
+        ]
+      },
+      "oracle_relative_pass_change": {
+        "favorable_pairs": 36,
+        "unfavorable_pairs": 0,
+        "difference": 0.075,
+        "paired_bootstrap_95": [
+          0.052083333333333336,
+          0.1
+        ]
+      }
+    },
+    "0.01": {
+      "methods": {
+        "blind": {
+          "first_pair_position_p50_p90": [
+            0.3132188083109655,
+            1.0540409714775152
+          ],
+          "relative_u3_abs_p50_p90": [
+            0.0001389463586446149,
+            0.0003517597853394006
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.0016255952319632182,
+            0.00413403974404523
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_winding": {
+          "first_pair_position_p50_p90": [
+            0.3132188083109194,
+            1.0540409714308092
+          ],
+          "relative_u3_abs_p50_p90": [
+            0.0001389463586446149,
+            0.00035175978509374153
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.0016255952319636953,
+            0.004134039744043452
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "third_received_snr_db": 15.0,
+      "oracle_p90_reduction_m": {
+        "difference_m": 4.670597242295571e-11,
+        "paired_bootstrap_95": [
+          -1.0658959048726047e-08,
+          4.668365694016074e-10
+        ]
+      },
+      "oracle_relative_pass_change": {
+        "favorable_pairs": 0,
+        "unfavorable_pairs": 0,
+        "difference": 0.0,
+        "paired_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "0.04": {
+      "methods": {
+        "blind": {
+          "first_pair_position_p50_p90": [
+            0.21100705507733059,
+            0.7469890450571172
+          ],
+          "relative_u3_abs_p50_p90": [
+            7.926270503015587e-05,
+            0.00019075939179111215
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.0008568278253084883,
+            0.002137253108349651
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_winding": {
+          "first_pair_position_p50_p90": [
+            0.21100705507715817,
+            0.746989045075492
+          ],
+          "relative_u3_abs_p50_p90": [
+            7.926270503004484e-05,
+            0.00019075939179131197
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.0008568278253092906,
+            0.002137253108352049
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "third_received_snr_db": 21.020599913279625,
+      "oracle_p90_reduction_m": {
+        "difference_m": -1.8374857191361116e-11,
+        "paired_bootstrap_95": [
+          -5.676231373819007e-09,
+          3.338052056989227e-11
+        ]
+      },
+      "oracle_relative_pass_change": {
+        "favorable_pairs": 0,
+        "unfavorable_pairs": 0,
+        "difference": 0.0,
+        "paired_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "0.12": {
+      "methods": {
+        "blind": {
+          "first_pair_position_p50_p90": [
+            0.15767770277507445,
+            0.6648422054918502
+          ],
+          "relative_u3_abs_p50_p90": [
+            4.998590390375979e-05,
+            0.0001224428898526642
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.0005280371098010262,
+            0.0014344062939681673
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_winding": {
+          "first_pair_position_p50_p90": [
+            0.1576777027752701,
+            0.6648422054929829
+          ],
+          "relative_u3_abs_p50_p90": [
+            4.998590390387081e-05,
+            0.0001224428898526642
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.0005280371098001588,
+            0.0014344062939683365
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "third_received_snr_db": 25.791812460476248,
+      "oracle_p90_reduction_m": {
+        "difference_m": -1.1326495297225847e-12,
+        "paired_bootstrap_95": [
+          -9.732437078469047e-12,
+          2.3156176975902554e-10
+        ]
+      },
+      "oracle_relative_pass_change": {
+        "favorable_pairs": 0,
+        "unfavorable_pairs": 0,
+        "difference": 0.0,
+        "paired_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "0.33333333": {
+      "methods": {
+        "blind": {
+          "first_pair_position_p50_p90": [
+            0.1440741498052468,
+            0.6116617254514722
+          ],
+          "relative_u3_abs_p50_p90": [
+            3.904852706676509e-05,
+            9.363065329627829e-05
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.00039268990558987554,
+            0.0010603002654045568
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_winding": {
+          "first_pair_position_p50_p90": [
+            0.14407414980470892,
+            0.6116617256905815
+          ],
+          "relative_u3_abs_p50_p90": [
+            3.904852706665407e-05,
+            9.363065329627829e-05
+          ],
+          "relative_w3_abs_p50_p90": [
+            0.000392689905590049,
+            0.0010603002654066254
+          ],
+          "third_relative_passes": 480,
+          "exact_second_winding_count": 480,
+          "exact_third_winding_count": 480,
+          "exact_third_winding_wilson_95": [
+            0.9920605009127221,
+            1.0
+          ],
+          "erroneous_third_winding_fraction_p50_p90": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "third_received_snr_db": 30.228787452803374,
+      "oracle_p90_reduction_m": {
+        "difference_m": -2.391092879250323e-10,
+        "paired_bootstrap_95": [
+          -2.1619668277850224e-09,
+          7.64248553331015e-09
+        ]
+      },
+      "oracle_relative_pass_change": {
+        "favorable_pairs": 0,
+        "unfavorable_pairs": 0,
+        "difference": 0.0,
+        "paired_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

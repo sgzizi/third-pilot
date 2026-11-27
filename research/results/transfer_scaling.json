@@ -1,0 +1,657 @@
+{
+  "seed": 711649,
+  "trials_per_geometry": 384,
+  "bootstrap_replicates": 3000,
+  "range_scales_m": [
+    1.6,
+    2.0,
+    2.4,
+    2.8,
+    3.2
+  ],
+  "calibrator_u": [
+    -0.4,
+    0.4,
+    0.6
+  ],
+  "calibrator_range_ratios": [
+    1.0,
+    1.4000000000000001,
+    1.0
+  ],
+  "target_u": 0.12,
+  "target_range_ratio": 1.2,
+  "calibration_sum_snr_db": 70,
+  "target_snr_db": 70,
+  "radial_search_m": [
+    1.0,
+    5.5
+  ],
+  "pairing": "Same standardized noise and common phase draws across ranges and pilot numbers. A held-out target has a separate scalar phase and noise from all calibration pilots.",
+  "normalization": "Signed errors in u and w=v/(D/R), centered covariance with denominator n\u22121. Weak standard deviation is square root of its largest eigenvalue.",
+  "interpretation": "Expected slope +3 in log range for two pilots and +2 for three under high-SNR local spherical scaling. Known static chain receives extra phase information.",
+  "methods": {
+    "two_pilots": {
+      "paired_valid_count": 384,
+      "sd_slope_against_log_range": 2.9012335999095593,
+      "tangent_sd_slope_against_log_range": 2.988528326917534,
+      "slope_bootstrap_95": [
+        2.732430277124541,
+        3.064736328485701
+      ],
+      "slope_bootstrap_valid_count": 3000,
+      "by_range": [
+        {
+          "reference_range_m": 1.6,
+          "weak_sd": 0.004828900125327997,
+          "weak_sd_bootstrap_95": [
+            0.004472188158155983,
+            0.005192626506388794
+          ],
+          "errors_mean": [
+            0.00035562283845277904,
+            4.688472592918428e-05
+          ],
+          "covariance": [
+            [
+              2.2365099419240486e-05,
+              4.616231646648781e-06
+            ],
+            [
+              4.616231646648781e-06,
+              9.618886878295972e-07
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9793405445418113,
+            -0.20221794632660206
+          ],
+          "tangent_covariance": [
+            [
+              2.2310437529770245e-05,
+              4.607006150005714e-06
+            ],
+            [
+              4.607006150005714e-06,
+              9.600124705496876e-07
+            ]
+          ],
+          "tangent_weak_sd": 0.004823081916971913,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.0,
+          "weak_sd": 0.009825522490075117,
+          "weak_sd_bootstrap_95": [
+            0.009136312511060254,
+            0.010490439268780355
+          ],
+          "errors_mean": [
+            0.00039101950222901927,
+            1.576883158200908e-06
+          ],
+          "covariance": [
+            [
+              9.261117938186982e-05,
+              1.907397395920334e-05
+            ],
+            [
+              1.907397395920334e-05,
+              3.959958389510675e-06
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9794294664065653,
+            -0.20178681903075532
+          ],
+          "tangent_covariance": [
+            [
+              8.444887934731667e-05,
+              1.7458013775449614e-05
+            ],
+            [
+              1.7458013775449614e-05,
+              3.6301347457218753e-06
+            ]
+          ],
+          "tangent_weak_sd": 0.009383965932014621,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.4,
+          "weak_sd": 0.015953811842632632,
+          "weak_sd_bootstrap_95": [
+            0.01476610022302693,
+            0.01715820358783441
+          ],
+          "errors_mean": [
+            7.168580556298804e-05,
+            -0.00017170169726389453
+          ],
+          "covariance": [
+            [
+              0.0002443222875569029,
+              4.991253686479111e-05
+            ],
+            [
+              4.991253686479111e-05,
+              1.0326491145122902e-05
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9797440483433407,
+            -0.2002538382548548
+          ],
+          "tangent_covariance": [
+            [
+              0.0002511000799035668,
+              5.194140219543509e-05
+            ],
+            [
+              5.194140219543509e-05,
+              1.0787866785278417e-05
+            ]
+          ],
+          "tangent_weak_sd": 0.01618166320002259,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.8,
+          "weak_sd": 0.02473576928471666,
+          "weak_sd_bootstrap_95": [
+            0.022801468436432597,
+            0.026586241783729703
+          ],
+          "errors_mean": [
+            -0.0003765345720580537,
+            -0.000519920049422349
+          ],
+          "covariance": [
+            [
+              0.0005875655145592665,
+              0.00011941355430546339
+            ],
+            [
+              0.00011941355430546339,
+              2.4868886024051043e-05
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9799282229521911,
+            -0.19935064048495205
+          ],
+          "tangent_covariance": [
+            [
+              0.0006315691356326527,
+              0.00013069166389186545
+            ],
+            [
+              0.00013069166389186545,
+              2.7124668279392575e-05
+            ]
+          ],
+          "tangent_weak_sd": 0.025663528289407635,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 3.2,
+          "weak_sd": 0.036910247256144495,
+          "weak_sd_bootstrap_95": [
+            0.03420244000547881,
+            0.03950109334810096
+          ],
+          "errors_mean": [
+            -0.000841068167881253,
+            -0.0011646842056336852
+          ],
+          "covariance": [
+            [
+              0.001308243124829002,
+              0.00026586409289580757
+            ],
+            [
+              0.00026586409289580757,
+              5.638888368094971e-05
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9799012477969693,
+            -0.19948319369295964
+          ],
+          "tangent_covariance": [
+            [
+              0.0014049280393856932,
+              0.0002907936824234159
+            ],
+            [
+              0.0002907936824234159,
+              6.032581898514905e-05
+            ]
+          ],
+          "tangent_weak_sd": 0.038276918518834545,
+          "calibration_boundary_cases": 1,
+          "target_boundary_cases": 0
+        }
+      ]
+    },
+    "distinct_third": {
+      "paired_valid_count": 384,
+      "sd_slope_against_log_range": 2.02991437261826,
+      "tangent_sd_slope_against_log_range": 2.0022366186354827,
+      "slope_bootstrap_95": [
+        1.8750829321031632,
+        2.1882454385407
+      ],
+      "slope_bootstrap_valid_count": 3000,
+      "by_range": [
+        {
+          "reference_range_m": 1.6,
+          "weak_sd": 0.00039540686702829465,
+          "weak_sd_bootstrap_95": [
+            0.00036591414747358706,
+            0.00042359525630252415
+          ],
+          "errors_mean": [
+            2.8509073126026414e-05,
+            -6.0701106785725906e-06
+          ],
+          "covariance": [
+            [
+              1.5634435180354192e-07,
+              -5.815000240356815e-10
+            ],
+            [
+              -5.815000240356815e-10,
+              5.301854533831261e-09
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.999992589398464,
+            0.0038498244316663723
+          ],
+          "tangent_covariance": [
+            [
+              1.509998191055497e-07,
+              -1.4357129352926184e-09
+            ],
+            [
+              -1.4357129352926184e-09,
+              5.8841419729477386e-09
+            ]
+          ],
+          "tangent_weak_sd": 0.0003886052264831926,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.0,
+          "weak_sd": 0.0006000399642638808,
+          "weak_sd_bootstrap_95": [
+            0.0005525137750869502,
+            0.0006462067047942737
+          ],
+          "errors_mean": [
+            9.815428715660704e-06,
+            -8.158112048097668e-06
+          ],
+          "covariance": [
+            [
+              3.600306076372323e-07,
+              -2.446444642343908e-09
+            ],
+            [
+              -2.446444642343908e-09,
+              1.5107322611314482e-08
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9999748501333451,
+            0.007092185896765534
+          ],
+          "tangent_covariance": [
+            [
+              3.6918869840601267e-07,
+              -3.34495322566355e-09
+            ],
+            [
+              -3.34495322566355e-09,
+              1.4252430857810949e-08
+            ]
+          ],
+          "tangent_weak_sd": 0.0006076349387296112,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.4,
+          "weak_sd": 0.0008845511814772062,
+          "weak_sd_bootstrap_95": [
+            0.0008220903326502768,
+            0.0009413848122432712
+          ],
+          "errors_mean": [
+            -1.0817623620120448e-05,
+            -1.3508035873877186e-06
+          ],
+          "covariance": [
+            [
+              7.82245992597668e-07,
+              -1.1790476348393432e-08
+            ],
+            [
+              -1.1790476348393432e-08,
+              3.01835463961911e-08
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9998771906351909,
+            0.01567174679089754
+          ],
+          "tangent_covariance": [
+            [
+              7.661838567708665e-07,
+              -6.754638083712678e-09
+            ],
+            [
+              -6.754638083712678e-09,
+              2.9427027153106206e-08
+            ]
+          ],
+          "tangent_weak_sd": 0.0008753546587300432,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.8,
+          "weak_sd": 0.0012237274594867828,
+          "weak_sd_bootstrap_95": [
+            0.0011410744849294349,
+            0.001303531117287576
+          ],
+          "errors_mean": [
+            -2.2334324861022716e-05,
+            5.790014391206461e-06
+          ],
+          "covariance": [
+            [
+              1.4971829518987053e-06,
+              -2.1704222164983372e-08
+            ],
+            [
+              -2.1704222164983372e-08,
+              5.224709777003143e-08
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9998872563839697,
+            0.015015809033737957
+          ],
+          "tangent_covariance": [
+            [
+              1.4201774951466216e-06,
+              -1.2310454305545291e-08
+            ],
+            [
+              -1.2310454305545291e-08,
+              5.4375943598082395e-08
+            ]
+          ],
+          "tangent_weak_sd": 0.0011917585513136373,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 3.2,
+          "weak_sd": 0.0015953657622925865,
+          "weak_sd_bootstrap_95": [
+            0.0014826254653746078,
+            0.0016975932788896133
+          ],
+          "errors_mean": [
+            -2.509254947837682e-05,
+            9.417466175658576e-06
+          ],
+          "covariance": [
+            [
+              2.5447789572847043e-06,
+              -3.185928774555009e-08
+            ],
+            [
+              -3.185928774555009e-08,
+              8.728167336849733e-08
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.9999160046257013,
+            0.012960852339825258
+          ],
+          "tangent_covariance": [
+            [
+              2.423578499899474e-06,
+              -2.0775490310603352e-08
+            ],
+            [
+              -2.0775490310603352e-08,
+              9.260683157640642e-08
+            ]
+          ],
+          "tangent_weak_sd": 0.0015568441325438393,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        }
+      ]
+    },
+    "known_static_chain": {
+      "paired_valid_count": 384,
+      "sd_slope_against_log_range": 1.0470340118323709,
+      "tangent_sd_slope_against_log_range": 0.9955482170071359,
+      "slope_bootstrap_95": [
+        0.889671777591663,
+        1.2035712861065242
+      ],
+      "slope_bootstrap_valid_count": 3000,
+      "by_range": [
+        {
+          "reference_range_m": 1.6,
+          "weak_sd": 3.269973154002625e-06,
+          "weak_sd_bootstrap_95": [
+            3.0254375232766195e-06,
+            3.5076771921312526e-06
+          ],
+          "errors_mean": [
+            7.998208609558537e-09,
+            -3.301934188816696e-08
+          ],
+          "covariance": [
+            [
+              2.683782687040369e-14,
+              -3.367110899851323e-14
+            ],
+            [
+              -3.367110899851323e-14,
+              1.0692618131663572e-11
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.003156881605451745,
+            0.9999950170368496
+          ],
+          "tangent_covariance": [
+            [
+              2.8457941705190706e-14,
+              1.2767604171989653e-14
+            ],
+            [
+              1.2767604171989653e-14,
+              1.0545927149619141e-11
+            ]
+          ],
+          "tangent_weak_sd": 3.2474517161514834e-06,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.0,
+          "weak_sd": 3.879519461511584e-06,
+          "weak_sd_bootstrap_95": [
+            3.613195417416851e-06,
+            4.1390345446945175e-06
+          ],
+          "errors_mean": [
+            1.8485991518651702e-09,
+            -3.1248733967021667e-07
+          ],
+          "covariance": [
+            [
+              2.888936208407585e-14,
+              -7.86649877520723e-15
+            ],
+            [
+              -7.86649877520723e-15,
+              1.505066713277559e-11
+            ]
+          ],
+          "weak_unit_direction": [
+            -0.0005236727409636514,
+            0.9999998628834207
+          ],
+          "tangent_covariance": [
+            [
+              2.8408674001931322e-14,
+              1.2759717951037632e-14
+            ],
+            [
+              1.2759717951037632e-14,
+              1.642898398844283e-11
+            ]
+          ],
+          "tangent_weak_sd": 4.053269534036951e-06,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.4,
+          "weak_sd": 4.6873055618900785e-06,
+          "weak_sd_bootstrap_95": [
+            4.355192000575687e-06,
+            5.0133187624209966e-06
+          ],
+          "errors_mean": [
+            3.545806103052128e-09,
+            -3.703589853895628e-07
+          ],
+          "covariance": [
+            [
+              3.0500923844405997e-14,
+              1.4327719208956535e-14
+            ],
+            [
+              1.4327719208956535e-14,
+              2.1970824074079598e-11
+            ]
+          ],
+          "weak_unit_direction": [
+            0.000653030948804872,
+            0.9999997867752672
+          ],
+          "tangent_covariance": [
+            [
+              2.838189533564266e-14,
+              1.2755438383797185e-14
+            ],
+            [
+              1.2755438383797185e-14,
+              2.3619424914498676e-11
+            ]
+          ],
+          "tangent_weak_sd": 4.859982696598126e-06,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 2.8,
+          "weak_sd": 5.708825214401822e-06,
+          "weak_sd_bootstrap_95": [
+            5.264458071864089e-06,
+            6.1346243024976615e-06
+          ],
+          "errors_mean": [
+            7.094051009133862e-09,
+            -2.760403390260827e-07
+          ],
+          "covariance": [
+            [
+              3.1499300342022205e-14,
+              2.7356592695066026e-14
+            ],
+            [
+              2.7356592695066026e-14,
+              3.259066234327448e-11
+            ]
+          ],
+          "weak_unit_direction": [
+            0.0008402109013129854,
+            0.9999996470227583
+          ],
+          "tangent_covariance": [
+            [
+              2.8365743196699494e-14,
+              1.2752859412016979e-14
+            ],
+            [
+              1.2752859412016979e-14,
+              3.211723639636563e-11
+            ]
+          ],
+          "tangent_weak_sd": 5.667207554399798e-06,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        },
+        {
+          "reference_range_m": 3.2,
+          "weak_sd": 6.70445773151801e-06,
+          "weak_sd_bootstrap_95": [
+            6.189387566702735e-06,
+            7.2164419413292625e-06
+          ],
+          "errors_mean": [
+            9.986476917366443e-09,
+            -1.4488699172495942e-07
+          ],
+          "covariance": [
+            [
+              3.157498686500958e-14,
+              5.332576017397334e-14
+            ],
+            [
+              5.332576017397334e-14,
+              4.494969016667661e-11
+            ]
+          ],
+          "weak_unit_direction": [
+            0.0011871746449235146,
+            0.999999295307933
+          ],
+          "tangent_covariance": [
+            [
+              2.8355257640121286e-14,
+              1.2751186154599825e-14
+            ],
+            [
+              1.2751186154599825e-14,
+              4.192241277915303e-11
+            ]
+          ],
+          "tangent_weak_sd": 6.474752247012876e-06,
+          "calibration_boundary_cases": 0,
+          "target_boundary_cases": 0
+        }
+      ]
+    }
+  },
+  "runtime_s": 79.86699699983001
+}

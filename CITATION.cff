@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these simulation materials, please cite this repository."
+title: "How a Third Pilot Changes the Range Scaling of Near-Field Phase Self-Calibration"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Wang
+    given-names: Zijun
+  - family-names: Xiang
+    given-names: Jiahua
+  - family-names: Guo
+    given-names: Ruining
+  - family-names: Miao
+    given-names: Yuchen
+repository-code: "https://github.com/sgzizi/third-pilot"

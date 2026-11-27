@@ -1,0 +1,206 @@
+{
+  "scenes": 384,
+  "seed": 34096721,
+  "phase_drift_deg": 0,
+  "calibration_sum_snr_db": 35,
+  "target_snr_db": 25,
+  "target_population": {
+    "u_uniform": [
+      -0.76,
+      0.76
+    ],
+    "r_m_uniform": [
+      1.45,
+      4.0
+    ]
+  },
+  "target_transfer_risk": "Prior mean trace of local Cartesian covariance of the fixed-calibration target estimator, evaluated at noisy coarse candidate positions. Uses a 5-by-5 Gauss\u2013Legendre grid over the predetermined target population, never the realized target position or its pilot.",
+  "first_pair_crb": "Maximum of the first two users' local Cartesian CRB traces at nominal coarse geometry.",
+  "candidate_inputs": "The four selectors share the same eight candidate slots and coarse pilot positions. All fits use the same phase procedure without coarse starts. Any slot shared by different methods shares its underlying noise draw, scaled by the allotted power.",
+  "repeat_shares": {
+    "equal_repeat_1": {
+      "repeated_user": 1,
+      "received_energy_fraction": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "equal_repeat_2": {
+      "repeated_user": 2,
+      "received_energy_fraction": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "balanced_repeat_1": {
+      "repeated_user": 1,
+      "received_energy_fraction": [
+        0.25,
+        0.5,
+        0.25
+      ]
+    },
+    "balanced_repeat_2": {
+      "repeated_user": 2,
+      "received_energy_fraction": [
+        0.5,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "bootstrap_replicates": 3000,
+  "bootstrap_comparisons": "Percentile intervals of paired scene draws. In best-repeat summaries, take the minimum over the applicable methods in each draw.",
+  "methods": {
+    "cubic": {
+      "p50_m": 0.1626099026651024,
+      "p90_m": 0.5301120457106977,
+      "p90_bootstrap_95_m": [
+        0.4546215368739577,
+        0.6110786469018612
+      ],
+      "method_minus_cubic_p90_m": 0.0,
+      "method_minus_cubic_paired_95_m": [
+        0.0,
+        0.0
+      ],
+      "same_pick_as_cubic": 384,
+      "median_predicted_target_risk_m2": 0.0636370558670723
+    },
+    "angular": {
+      "p50_m": 0.17875469830565302,
+      "p90_m": 0.6693141217211394,
+      "p90_bootstrap_95_m": [
+        0.5681299328181465,
+        0.8347231634711094
+      ],
+      "method_minus_cubic_p90_m": 0.13920207601044166,
+      "method_minus_cubic_paired_95_m": [
+        0.00926678980613449,
+        0.2885715632451952
+      ],
+      "same_pick_as_cubic": 143,
+      "median_predicted_target_risk_m2": 0.10982991821376678
+    },
+    "first_pair_crb": {
+      "p50_m": 0.17928994386527985,
+      "p90_m": 0.56823196664546,
+      "p90_bootstrap_95_m": [
+        0.4811316858572944,
+        0.6423917842003629
+      ],
+      "method_minus_cubic_p90_m": 0.03811992093476235,
+      "method_minus_cubic_paired_95_m": [
+        -0.050954086270472265,
+        0.1075749884166664
+      ],
+      "same_pick_as_cubic": 221,
+      "median_predicted_target_risk_m2": 0.06676137286332545
+    },
+    "target_transfer_risk": {
+      "p50_m": 0.16410604912777796,
+      "p90_m": 0.5414755776893432,
+      "p90_bootstrap_95_m": [
+        0.457382427387296,
+        0.6363877946005823
+      ],
+      "method_minus_cubic_p90_m": 0.01136353197864548,
+      "method_minus_cubic_paired_95_m": [
+        -0.05922523891060927,
+        0.0834366107729777
+      ],
+      "same_pick_as_cubic": 304,
+      "median_predicted_target_risk_m2": 0.06185169241492171
+    },
+    "equal_repeat_1": {
+      "p50_m": 0.5676973420072758,
+      "p90_m": 1.6311490525918977,
+      "p90_bootstrap_95_m": [
+        1.4581371390189877,
+        1.7108742155592298
+      ],
+      "method_minus_cubic_p90_m": 1.1010370068811999,
+      "method_minus_cubic_paired_95_m": [
+        0.9075531009599281,
+        1.2197479775282005
+      ]
+    },
+    "equal_repeat_2": {
+      "p50_m": 0.5031806100916753,
+      "p90_m": 1.4681833576702283,
+      "p90_bootstrap_95_m": [
+        1.3831591379787225,
+        1.632185812294735
+      ],
+      "method_minus_cubic_p90_m": 0.9380713119595306,
+      "method_minus_cubic_paired_95_m": [
+        0.8149271713332624,
+        1.1020737665840374
+      ]
+    },
+    "balanced_repeat_1": {
+      "p50_m": 0.549366197008207,
+      "p90_m": 1.6237864465072926,
+      "p90_bootstrap_95_m": [
+        1.3967611721269322,
+        1.7135143826309716
+      ],
+      "method_minus_cubic_p90_m": 1.093674400796595,
+      "method_minus_cubic_paired_95_m": [
+        0.8402015948926368,
+        1.1979856259137522
+      ]
+    },
+    "balanced_repeat_2": {
+      "p50_m": 0.49639090010863085,
+      "p90_m": 1.4459149245511458,
+      "p90_bootstrap_95_m": [
+        1.3056975865957459,
+        1.6516191361387251
+      ],
+      "method_minus_cubic_p90_m": 0.9158028788404481,
+      "method_minus_cubic_paired_95_m": [
+        0.7579527274866147,
+        1.127688306867808
+      ]
+    },
+    "better_balanced_repeat": {
+      "method": "balanced_repeat_2",
+      "p90_m": 1.4459149245511458,
+      "p90_bootstrap_95_m": [
+        1.3056975865957459,
+        1.6464260112581428
+      ],
+      "method_minus_cubic_p90_m": 0.9158028788404481,
+      "method_minus_cubic_paired_95_m": [
+        0.7577217520191266,
+        1.1215070904280275
+      ],
+      "method_minus_target_transfer_p90_m": 0.9044393468618026,
+      "method_minus_target_transfer_paired_95_m": [
+        0.7456324661619638,
+        1.116313965547445
+      ]
+    },
+    "better_repeat": {
+      "method": "balanced_repeat_2",
+      "p90_m": 1.4459149245511458,
+      "p90_bootstrap_95_m": [
+        1.3056975865957459,
+        1.6313209684425016
+      ],
+      "method_minus_cubic_p90_m": 0.9158028788404481,
+      "method_minus_cubic_paired_95_m": [
+        0.7577217520191266,
+        1.088068346161302
+      ],
+      "method_minus_target_transfer_p90_m": 0.9044393468618026,
+      "method_minus_target_transfer_paired_95_m": [
+        0.7456324661619638,
+        1.0671657423582985
+      ]
+    }
+  }
+}

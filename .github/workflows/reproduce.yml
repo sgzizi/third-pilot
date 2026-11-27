@@ -1,0 +1,29 @@
+name: Reproducibility
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python reproduce.py check
+      - run: python reproduce.py render
+      - run: diff -u research/figures/baseline_comparison.tex build/reference/baseline_comparison.tex
+      - run: python reproduce.py simulate target_transfer --trials 4 --jobs 2 --output build/smoke
