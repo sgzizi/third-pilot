@@ -37,9 +37,11 @@ def style():
     })
 
 
-def save(figure, name, folder=RESEARCH / "figures"):
+def save(figure, name, folder=RESEARCH / "figures", *, preview=False):
     folder.mkdir(parents=True, exist_ok=True)
     figure.savefig(folder / f"{name}.pdf")
+    if preview:
+        figure.savefig(folder / f"{name}.png", dpi=300)
     plt.close(figure)
 
 

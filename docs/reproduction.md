@@ -40,7 +40,7 @@ Table I and Fig. 2 share the same 384 scenes, with 96 scenes per pair type and r
 
 Calibration uses 35 dB summed received SNR. The independent target has 25 dB received SNR and uses the same observations across methods. In Fig. 2, the first two slots split the energy left by the third slot equally. Each paired bootstrap draw recomputes which amplitude-aided repeat has the lower P90. The reported intervals are pointwise 95% intervals.
 
-Fig. 3 uses separate scene draws from the same distribution. In panel (a), phase perturbations are independent across slots. In panel (b), the per-slot RMS is fixed at $5^\circ$, and the calibration phase correlation varies while the target observations stay fixed. Each Gaussian phase field shares 35% of its variance within 16-chain groups. The known-phase reference in panel (b) includes the shared calibration phase.
+Fig. 3 uses separate scene draws from the same distribution. In panel (a), phase perturbations are independent across slots. In panel (b), the total calibration RMS stays at $\sigma=5^\circ$ and the horizontal axis gives the pilot-specific component $\sigma\sqrt{1-\gamma}$. Values of $0^\circ$, $1^\circ$, $2.5^\circ$, and $5^\circ$ correspond to calibration correlations $\gamma=1$, $0.96$, $0.75$, and $0$. Target observations stay fixed during this sweep. Each Gaussian phase field shares 35% of its variance within 16-chain groups. The known-phase reference in panel (b) includes the shared calibration phase.
 
 ## Calibration fitting and timing
 

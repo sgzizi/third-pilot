@@ -31,7 +31,7 @@ python reproduce.py check
 python reproduce.py render
 ~~~
 
-On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`. The quick check covers the spherical-wave derivatives, Fisher-information identities, rank conditions, and target covariance. Rendering writes vector PDFs and the LaTeX table into `build/reference/`. GitHub Actions runs these checks and a small blind-localization simulation on both Python versions.
+On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`. The quick check covers the spherical-wave derivatives, Fisher-information identities, rank conditions, and target covariance. Rendering writes vector PDFs, PNG previews, and the LaTeX table into `build/reference/`. GitHub Actions runs these checks and a small blind-localization simulation on both Python versions.
 
 ## Figures and data
 
