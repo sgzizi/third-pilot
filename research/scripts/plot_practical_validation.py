@@ -12,28 +12,31 @@ from matplotlib.transforms import blended_transform_factory
 from plot_results import RESEARCH, load, plt, save, style
 
 
-INK = "#172d3a"
-BLUE = "#0072b2"
-SLATE = "#566777"
-VERMILION = "#d55e00"
-GRID = "#dde5e9"
+INK = "#242424"
+BLUE = "#126fa9"
+SLATE = "#505050"
+VERMILION = "#b44937"
+GRID = "#e5e5e5"
 
 
 def manuscript_style():
     style()
     plt.rcParams.update({
-        "font.family": "DejaVu Sans",
-        "mathtext.fontset": "dejavusans",
-        "font.size": 8.0,
+        "font.family": "STIXGeneral",
+        "mathtext.fontset": "stix",
+        "font.size": 8.5,
         "text.color": INK,
         "axes.labelcolor": INK,
-        "axes.labelsize": 8.6,
-        "axes.labelpad": 3.8,
-        "xtick.labelsize": 7.7,
-        "ytick.labelsize": 7.7,
+        "axes.labelsize": 9.2,
+        "axes.labelpad": 3.0,
+        "axes.titlesize": 9.3,
+        "axes.titleweight": "normal",
+        "axes.titlepad": 2.5,
+        "xtick.labelsize": 8.5,
+        "ytick.labelsize": 8.5,
         "xtick.color": INK,
         "ytick.color": INK,
-        "legend.fontsize": 7.6,
+        "legend.fontsize": 8.4,
         "figure.facecolor": "white",
         "axes.facecolor": "white",
         "axes.unicode_minus": True,
@@ -46,13 +49,13 @@ def report(name, results_dir):
 
 
 def finish_axis(axis, grid="y"):
-    axis.spines[["top", "right"]].set_visible(False)
-    axis.spines[["left", "bottom"]].set_color("#83939d")
-    axis.spines[["left", "bottom"]].set_linewidth(.55)
-    axis.tick_params(length=2.5, width=.55, color="#83939d", pad=3)
+    for spine in axis.spines.values():
+        spine.set_color(INK)
+        spine.set_linewidth(.55)
+    axis.tick_params(direction="in", length=2.6, width=.55, color=INK, pad=3)
     axis.xaxis.set_minor_locator(NullLocator())
     axis.yaxis.set_minor_locator(NullLocator())
-    axis.grid(axis=grid, color=GRID, linewidth=.46)
+    axis.grid(axis=grid, color=GRID, linewidth=.44)
     axis.set_axisbelow(True)
 
 
@@ -125,23 +128,21 @@ def snr_panel(axis, table):
 def mechanism_figure(reference, alternate, snr_table, figure_dir):
     # These fixed slots keep titles, keys and axes separate at the print size.
     figure = plt.figure(figsize=(3.19, 3.39))
-    left, span = .19, .785
-    upper = figure.add_axes((left, .61, span, .272))
-    lower = figure.add_axes((left, .123, span, .264))
+    left, span = .175, .799
+    upper = figure.add_axes((left, .604, span, .269))
+    lower = figure.add_axes((left, .118, span, .267))
     range_key = range_panel(upper, reference, alternate)
     snr_key = snr_panel(lower, snr_table)
 
-    for axis, text, key, title_y, key_y in (
-        (upper, "(a)  Range scaling", range_key, .981, .925),
-        (lower, "(b)  Finite-SNR fit", snr_key, .485, .432),
+    for axis, title, key, key_y in (
+        (upper, "(a) Range scaling", range_key, .968),
+        (lower, "(b) Finite-SNR fit", snr_key, .481),
     ):
-        figure.text(left, title_y, text, va="top", fontsize=8.8,
-                    fontweight="semibold", color=INK)
+        axis.set_title(title, loc="left")
         figure.legend(
-            handles=key, loc="center left", bbox_to_anchor=(left, key_y),
+            handles=key, loc="upper left", bbox_to_anchor=(left, key_y),
             borderaxespad=0, borderpad=0, ncols=len(key),
-            fontsize=7.0, handlelength=1.35, handletextpad=.44,
-            columnspacing=.76, frameon=False, labelcolor=INK,
+            fontsize=8.1, handlelength=1.25, handletextpad=.35, columnspacing=.72,
         )
         finish_axis(axis)
     save_positioning_panel(figure, "mechanism_validation", figure_dir)
@@ -182,12 +183,12 @@ def power_figure(sweep, figure_dir):
     axis.set_yticks(rows, labels=[f"{100 * share:.3g}%" for share in shares])
     axis.set_xticks([tick for tick in (-.5, 0, .5, 1.) if axis.get_xlim()[0] < tick < axis.get_xlim()[1]])
     finish_axis(axis, grid="x")
-    axis.spines["left"].set_visible(False)
+    axis.spines[["left", "top", "right"]].set_visible(False)
     axis.tick_params(axis="y", length=0, pad=5)
-    figure.text(.027, .954, "Third-slot share", fontsize=8.1, fontweight="medium", va="top")
+    figure.text(.027, .954, "Third-slot share", va="top")
     text_coordinates = blended_transform_factory(axis.transData, figure.transFigure)
     axis.text(0, .954, "Equal P90", transform=text_coordinates, clip_on=False,
-              ha="center", va="top", fontsize=7.7, color=SLATE)
+              ha="center", va="top", color=SLATE)
     save_positioning_panel(figure, "target_power_allocation", figure_dir)
 
 
@@ -216,9 +217,9 @@ def accuracy_figure(table, figure_dir):
 
 def phase_sensitivity_figure(sweep, coherence, figure_dir):
     figure, axes = plt.subplots(2, 1, figsize=(3.19, 3.62), sharey=True)
-    figure.subplots_adjust(left=.168, right=.978, bottom=.116, top=.866, hspace=.56)
+    figure.subplots_adjust(left=.168, right=.978, bottom=.113, top=.878, hspace=.49)
     figure.text(.035, .485, "New-user P90 error (m)", rotation=90,
-                va="center", ha="center", fontsize=8.6)
+                va="center", ha="center", fontsize=9.2)
 
     total_rms = np.asarray(sweep["phase_rms_levels_deg"], dtype=float)
     independent_keys = ["clean" if rms == 0 else f"grouped|{rms:g}" for rms in total_rms]
@@ -234,9 +235,9 @@ def phase_sensitivity_figure(sweep, coherence, figure_dir):
     repeat_by_coherence = coherence["paired_contrasts"]
 
     styles = (
-        ("Third user", BLUE, "o", "-", BLUE, 1.35),
+        ("Third user", BLUE, "o", "-", "white", 1.25),
         ("Amp. repeat", VERMILION, "s", (0, (3.4, 2.1)), "white", 1.10),
-        ("Known phase", SLATE, "^", (0, (1.0, 1.7)), SLATE, .90),
+        ("Known phase", SLATE, "^", (0, (1.0, 1.7)), "white", .90),
     )
 
     def panel(axis, x, conditions, keys, reference, repeat_key, repeat_fields):
@@ -259,11 +260,10 @@ def phase_sensitivity_figure(sweep, coherence, figure_dir):
         axis.set_xticks(x, labels=[f"{value:g}" for value in x])
         axis.set_xlim(-.23, max(total_rms.max(), pilot_rms.max()) + .23)
         finish_axis(axis)
-        axis.get_ygridlines()[0].set_visible(False)
 
     y_ticks = np.arange(0, 2.6, .5)
     axes[0].set_yticks(y_ticks, labels=[f"{value:g}" for value in y_ticks])
-    axes[0].set_ylim(-.075, 2.68)
+    axes[0].set_ylim(-.12, 2.68)
 
     panel(axes[0], total_rms, sweep["conditions"], independent_keys,
           "known_static_chain", repeat_by_drift, ("p90_m", "p90_bootstrap_95_m"))
@@ -273,10 +273,10 @@ def phase_sensitivity_figure(sweep, coherence, figure_dir):
 
     for axis, heading, label in zip(
         axes,
-        ("(a) Independent pilot drift", "(b) Calibration coherence"),
-        ("Per-slot phase RMS (°)", "Pilot-specific calibration RMS (°)"),
+        ("(a) Independent slots", "(b) Correlated calibration slots"),
+        ("Per-slot phase RMS (°)", "Pilot-specific RMS (°)"),
     ):
-        axis.set_title(heading, loc="left", fontsize=8.5, fontweight="semibold", pad=4.2)
+        axis.set_title(heading, loc="left")
         axis.set_xlabel(label)
         axis.tick_params(labelleft=True)
 
@@ -285,7 +285,7 @@ def phase_sensitivity_figure(sweep, coherence, figure_dir):
                ms=3.8, mew=.8, lw=width, label=label)
         for label, color, marker, line, fill, width in styles
     ]
-    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.53, .989),
+    figure.legend(handles=handles, loc="upper left", bbox_to_anchor=(.168, .973),
                   ncols=3, borderaxespad=0, borderpad=0, handlelength=1.35,
                   columnspacing=.95, handletextpad=.44)
 
